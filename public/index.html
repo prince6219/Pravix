@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06070c"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>Pravix — Music player for Windows & Android</title>
+<meta name="description" content="Play your local music, follow synced lyrics and record your voice with Pravix on Windows and Android. Explore playlists, Sing and personal listening recaps.">
+<link rel="icon" href="assets/logo.png"><link rel="preload" as="font" href="assets/font.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><script defer src="site.js"></script></head>
+<body id="top"><div class="progress"></div>
+<nav><a class="brand" href="#top"><img alt="" src="assets/logo.png">Pravix</a>
+<div id="links"><a href="#tour">Overview</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">FAQ</a></div>
+<a class="tiny" href="#download">Get Pravix <i data-i="arrow"></i></a><button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="links"><i data-i="menu"></i></button></nav>
+<main><section class="hero">
+<canvas id="waves" aria-hidden="true"></canvas>
+<div class="heroCopy"><a class="pill" href="#download"><span></span> PRAVIX 1.8.2 <em></em> WINDOWS & ANDROID <i data-i="right"></i></a>
+<h1>Your music.<br><b>In full color.</b></h1>
+<p>Play your collection, sing along with synced lyrics and<br class="wide"> turn your listening history into a playlist of its own.</p>
+<div class="actions"><a class="btn" href="#tour"><i data-i="play"></i> Explore the player</a><a class="btn dim" href="#download"><i data-i="devices"></i> Get Pravix</a></div></div>
+<div id="tour">
+<div class="mock">
+<div class="bar"><span class="lamps">● ● ●</span><span>PRAVIX &nbsp; / &nbsp; PLAYER PREVIEW</span><span class="levels"><u></u><u></u><u></u><u></u></span></div>
+<div class="screen"><aside><strong><img alt="" src="assets/logo.png">Pravix</strong>
+<span class="active"><i data-i="disc"></i> Now playing</span><span><i data-i="library"></i> Your library</span><span><i data-i="heart"></i> Liked songs</span><span><i data-i="mic"></i> Sing</span><span><i data-i="rank"></i> Leaderboard</span></aside>
+<div class="art"><canvas id="cover" width="650" height="650" aria-label="Illustrated album sleeve"></canvas><span id="coverName">Afterglow</span></div>
+<div class="info"><small>PREVIEW QUEUE</small><div id="tracks"></div></div></div>
+<div class="deck"><span id="now"></span><div><button aria-label="Previous preview" id="prev"><i data-i="prev"></i></button><button id="preview" aria-label="Start visual preview"><i data-i="play"></i></button><button aria-label="Next preview" id="next"><i data-i="next"></i></button></div><span>Visual demo · muted</span></div>
+<div class="timeline"></div></div>
+<span class="float left"><i data-i="wave"></i> 10-band EQ</span><span class="float right"><i data-i="mic"></i> Sing mode</span>
+</div></section>
+<section class="block" id="features"><small>INSIDE PRAVIX</small><h2>From listener to <b>lead singer.</b></h2>
+<div class="grid"><article class="large"><i data-i="mic"></i><h3>Sing your version</h3><p>Choose a track, follow the words, then record your voice. Save a take to replay or share.</p><div class="lyric" aria-hidden="true">Take a breath<br><b>Find your own sound</b><br>Let the night unfold</div></article>
+<article><i data-i="wave"></i><h3>Shape your sound</h3><p>Adjust the equalizer and try headphone profiles. Available effects depend on your device.</p><div id="eq" aria-hidden="true"></div></article>
+<article><i data-i="rank"></i><h3>See where you stand</h3><p>Check the leaderboard, revisit your top artists and share your monthly listening recap.</p></article>
+<article><i data-i="library"></i><h3>Keep your collection close</h3><p>Import local files, organize folders and queue the tracks you want to hear next.</p></article></div></section>
+<section class="block" id="google"><small>OPTIONAL GOOGLE CONNECTIONS</small><h2>Two ways to <b>stay in sync.</b></h2>
+<p>Google sign-in uses your email and basic profile through Supabase to identify your Pravix account. In Listening tools, connect each service separately. Google access is currently limited to approved testers.</p>
+<div class="grid"><article><i data-i="play"></i><h3>YouTube playlists</h3><p>Review the track counts before merging. Pravix reads playlist details and adds missing videos to a playlist you choose or a new private playlist. Existing visibility stays the same.</p></article><article><i data-i="cloud"></i><h3>Google Drive backups</h3><p>Save playlist names and track details in the app’s private Drive folder. Restore them as new copies. Audio files stay out of the backup.</p></article></div>
+<a class="text" href="privacy.html">How Pravix handles your data ↗</a></section>
+<section class="block" id="plans"><small>PRAVIX PREMIUM</small><h2>Pick your <b>pace.</b></h2><div class="prices"></div><p>Choose a plan inside Pravix. Check the purchase screen for availability and payment terms.</p></section>
+<section class="block" id="download"><small>GET PRAVIX</small><h2>At your desk. <b>On the go.</b></h2>
+<div class="toggle"><button aria-pressed="true">Windows</button><button aria-pressed="false">Android</button></div>
+<div class="platform"><i data-i="devices"></i><div><h3 id="os">Pravix for Windows</h3><p id="desc">Desktop library, keyboard controls and a full-size lyrics view.</p></div><strong>1.8.2</strong></div>
+<p>Public downloads are not available yet. <a class="text" href="mailto:prince.kumar.dev.in@gmail.com?subject=Pravix%20release%20access">Ask about access ↗</a></p></section>
+<section class="block" id="faq"><small>FAQ</small><h2>Before you <b>press play.</b></h2>
+<details><summary>Can I use my own music?</summary><p>Yes. Import songs from your device and create local playlists. Use music you have permission to play or record.</p></details>
+<details><summary>Do I need to connect Google?</summary><p>Local listening works in guest mode. Google sign-in, YouTube playlist sync and Drive backups are optional. During testing, Google access is limited to approved accounts.</p></details>
+<details><summary>How do I disconnect a Google account?</summary><p>Open Listening tools and disconnect the selected connection. You can also <a href="https://myaccount.google.com/connections">revoke access with Google</a>. Existing copies remain until removed.</p></details>
+<details><summary>Where can I get help?</summary><p>Email <a href="mailto:prince.kumar.dev.in@gmail.com">Pravix support</a> with your platform and app version. Never include passwords or login codes.</p></details></section></main>
+<footer><a class="brand" href="#top"><img alt="" src="assets/logo.png">Pravix</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:prince.kumar.dev.in@gmail.com">Contact</a></footer>
+</body></html>
