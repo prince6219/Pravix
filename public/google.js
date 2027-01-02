@@ -16,6 +16,27 @@
   btn.href=callback.href
   btn.hidden=false
   btn.className='btn'
+  if(state.startsWith('pv27') && window.pravixReturn){
+   btn.addEventListener('click',event=>{
+    if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey)return
+    event.preventDefault()
+    if(btn.getAttribute('aria-busy')==='true')return
+    btn.setAttribute('aria-busy','true')
+    btn.textContent='Connecting…'
+    window.pravixReturn(state,callback.href).then(()=>{
+     btn.removeAttribute('href')
+     btn.hidden=true
+     btn.style.display='none'
+     document.getElementById('status').textContent='Pravix received your response.'
+     document.getElementById('help').textContent='Check the app to confirm the result. You can close this tab.'
+    }).catch(()=>{
+     btn.removeAttribute('aria-busy')
+     btn.textContent='Open Pravix directly'
+     document.getElementById('help').textContent='No confirmation yet. Check Pravix or try the direct link.'
+    })
+   },{once:true})
+   return
+  }
   btn.addEventListener('click',()=>{
    document.getElementById('help').textContent='Allow your browser to open Pravix. Keep this tab open until the app responds. If nothing happens, check the app prompt beside the address bar and try again. Never share this link.'
    btn.textContent='Try opening Pravix again'
